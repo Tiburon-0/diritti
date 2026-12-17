@@ -1,0 +1,17 @@
+[project]
+name = "diritti"
+version = "0.1.0"
+description = "Bilingual RAG assistant for fundamental rights in Italy (Chroma, OpenRouter, Gradio, Plotly)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
+    "gradio>=6.26.0",
+    "numpy>=2.5.2",
+    "openai>=3.7.0",
+    "plotly>=7.0.0",
+    "pymupdf>=2.1",
+    "scikit-learn>=1.9.0",
+    "tiktoken>=0.14.0",
+]
